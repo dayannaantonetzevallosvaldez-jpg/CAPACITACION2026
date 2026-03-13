@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="1" failures="0" name="Compra de productos en SauceDemo" skipped="0" tests="1" time="34.67" timestamp="2026-03-13 06:24:14"><testcase name="Seleccionar productos y completar la compra"><error message="Could not instantiate class org.openqa.selenium.chrome.ChromeDriver" type="net.thucydides.core.webdriver.DriverConfigurationError">Could not instantiate class org.openqa.selenium.chrome.ChromeDriver</error><system-err>Could not instantiate class org.openqa.selenium.chrome.ChromeDriver&#13;
+org.example.tasks.OpenPage.performAs(OpenPage.java:21)&#13;
+org.example.stepdefinitions.LoginSD.openSauceDemoPage(LoginSD.java:41)&#13;
+</system-err></testcase></testsuite>
